@@ -5,7 +5,7 @@ The following PHP modules are included in the custom docker image [Deployer](htt
 * curl
 * date
 * dom
-* FFI
+* **FFI**
 * fileinfo
 * filter
 * ftp
@@ -34,3 +34,5 @@ The following PHP modules are included in the custom docker image [Deployer](htt
 * xmlreader
 * xmlwriter
 * zlib
+
+(Marked **bold** are the custom added modules)
