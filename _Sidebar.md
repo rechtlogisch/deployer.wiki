@@ -1,3 +1,3 @@
-_Known issues_
+## Known issues
 
 * [[Access private repositories with your Pipeline SSH Key]]
