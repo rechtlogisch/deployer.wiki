@@ -2,3 +2,8 @@ Wiki pages for the custom docker image [Deployer](https://github.com/rechtlogisc
 
 * [[Known issues]]
   * [[Access private repositories with your Pipeline SSH Key]]
+
+* Usage examples
+  * [[Bitbucket Pipeline]]
+  * [[GitLab Pipeline]]
+
