@@ -1,4 +1,4 @@
-Wiki pages for the custom docker image [Deployer](https://github.com/rechtlogisch/deployer)
+Wiki pages for the custom docker image [rechtlogisch/deployer](https://github.com/rechtlogisch/deployer)
 
 * [[Known issues]]
   * [[Access private repositories with your Pipeline SSH Key]]
