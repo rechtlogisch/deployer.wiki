@@ -20,7 +20,7 @@ The following PHP modules are included in the custom docker image [Deployer](htt
 * pdo_sqlite
 * Phar
 * posix
-* random
+* **random** (PHP 8.2 only)
 * readline
 * Reflection
 * session
