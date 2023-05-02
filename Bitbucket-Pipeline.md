@@ -4,7 +4,7 @@ Add `bitbucket-pipelines.yml` to your repository.
 
 Example:
 ```yml
-image: rechtlogisch/deployer
+image: ghcr.io/rechtlogisch/deployer
 
 pipelines:
   default:
