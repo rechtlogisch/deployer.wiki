@@ -2,7 +2,7 @@ If you want to access private repositories during deployment on a remote host an
 
 For this to work the SSH Key agent has to be started inside the container and the native Pipeline SSH Key has to be forwarded using the agent.
 
-Add the following lines to your `bitbucket-pipelines.yml` scripts before the deploy line:
+Add the following lines to your pipeline configuration before the deploy line:
 
 ```
 - eval $(ssh-agent)
