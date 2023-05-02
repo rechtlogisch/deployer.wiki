@@ -4,7 +4,7 @@ Add `.gitlab-ci.yml` to your repository.
 
 Example:
 ```yml
-image: rechtlogisch/deployer
+image: ghcr.io/rechtlogisch/deployer
 
 stages:
   - test
